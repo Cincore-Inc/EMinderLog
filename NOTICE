@@ -1,0 +1,8 @@
+EMinderLog
+
+This repository contains a modified version of ClkLog community edition.
+Original upstream: https://github.com/clklog/clklog
+License: GNU Affero General Public License version 3.
+
+The AGPL-3.0 license text is included in LICENSE. Some imported modules
+also keep their original LICENSE files.

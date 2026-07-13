@@ -1,0 +1,22 @@
+{
+  "name": "eminderlog-init",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx src/self-check.ts",
+    "render:init": "tsx src/cli.ts render-script init"
+  },
+  "dependencies": {
+    "@clickhouse/client": "^1.23.1",
+    "mysql2": "^3.22.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  }
+}
